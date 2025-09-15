@@ -1,0 +1,71 @@
+.kino-row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.kino-section{
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    border: 1px solid #ddd;
+    position: relative;
+    width: 580px;
+    height: 300px;
+}
+.kino-image{
+    max-width: 150px;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+.kino-info{
+    text-align: left;
+    width: 100%;
+}
+.kino-info b{
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: block;
+}
+.kino-info i{
+    text-align: center;
+    color: #212529bf;
+}
+.wiek{
+    text-align: center;
+    width: 100px;
+    display: block;
+    font-size: 14px;
+    background-color: #D1E7DD;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #a7ccbb;
+    border-radius: 5px;
+    color: #0A3622;
+}
+.godziny{
+    width: 200px;
+    margin-right: 50px;
+    margin-top: 80px;
+    display: flex;
+    gap: 10px;
+}
+.godzina-label{
+    display: inline-block;
+    padding: 10px 20px;
+    color: #212529;
+    border: 1px solid #03a9f4;
+    border-radius: 5px;
+    font-size: 22px;
+    font-weight: 700;
+}
+.naglowek{
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
